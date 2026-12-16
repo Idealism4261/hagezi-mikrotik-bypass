@@ -1,13 +1,11 @@
 # Hagezi DoH/VPN/TOR/Proxy Bypass list
 # Converted to MikroTik Adlist hosts format
 # Source: https://github.com/hagezi/dns-blocklists
-# Entries: 15293
+# Entries: 15271
 
 0.0.0.0 000000555.xyz
 0.0.0.0 0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com
 0.0.0.0 003153.xyz
-0.0.0.0 005.masi.ir.he6fhd.ru
-0.0.0.0 00c.ir.meli-n13.info
 0.0.0.0 02akgaayi2fi3xkdi13s0jtxj.online
 0.0.0.0 041ad0cfb636.xyz
 0.0.0.0 04a0f262f2f391ead91af1f0ecc6ef3a.top
@@ -28,11 +26,12 @@
 0.0.0.0 1.11i.eu
 0.0.0.0 1.baumgardner.us
 0.0.0.0 1.dns.noridev.moe
+0.0.0.0 1.dohezari.info
 0.0.0.0 1.hotelne.com
-0.0.0.0 1.mci.abrdns.com
 0.0.0.0 1.rdnls.ru
 0.0.0.0 1.rock-review.ru
 0.0.0.0 1.thetravelingtourguide.com
+0.0.0.0 10.bangerade.us
 0.0.0.0 10.ln7371.top
 0.0.0.0 1003957851.rsc.cdn77.org
 0.0.0.0 1007440730.rsc.cdn77.org
@@ -117,7 +116,6 @@
 0.0.0.0 114.ip-158-69-222.net
 0.0.0.0 1142797333.rsc.cdn77.org
 0.0.0.0 1145145.com
-0.0.0.0 115.masi.ir.he6fhd.ru
 0.0.0.0 1153865737.rsc.cdn77.org
 0.0.0.0 1154634071.rsc.cdn77.org
 0.0.0.0 1154637584.rsc.cdn77.org
@@ -507,6 +505,7 @@
 0.0.0.0 205.209.125.106.sslip.io
 0.0.0.0 205.209.125.106.traefik.me
 0.0.0.0 21.computerne.com
+0.0.0.0 212.108.98.8.aprawood.ir
 0.0.0.0 2178164b.vpn.obed.eu.cc
 0.0.0.0 22044.vip
 0.0.0.0 22044.xyz
@@ -711,6 +710,7 @@
 0.0.0.0 66-23-193-126.plesk.page
 0.0.0.0 66.23.193.126.backname.io
 0.0.0.0 663u6xrx.com
+0.0.0.0 666.loplopp.online
 0.0.0.0 669ac91f82c1b51cffa0d62a5c488f39.top
 0.0.0.0 66jsq.top
 0.0.0.0 66laomao.com
@@ -829,6 +829,7 @@
 0.0.0.0 922proxy.com
 0.0.0.0 92fb0f698843648d5b6a5a7c754055e5.top
 0.0.0.0 935a0c6f55dc46d2dcf2522c4d8bd546.top
+0.0.0.0 94.184.39.8.aprawood.ir
 0.0.0.0 94.theartieschaffer.com
 0.0.0.0 951890422.xyz
 0.0.0.0 95528a953a2a9676d2341b62f9cd07247635518b.com
@@ -868,7 +869,6 @@
 0.0.0.0 ab.zaydstillhasbraindamage.duckdns.org
 0.0.0.0 abc123.welltypers.it.com
 0.0.0.0 abcdefghijklmnopqrstuvwxynowikmyabcs.myclarevision.com
-0.0.0.0 abcmathforkids.jumpingcrab.com
 0.0.0.0 abcproxy.com
 0.0.0.0 abcvpn.online
 0.0.0.0 abel.waringer-atg.de
@@ -1425,9 +1425,6 @@
 0.0.0.0 advancedvpn.com
 0.0.0.0 adventureize.com
 0.0.0.0 ae-agh1.dns.cryptroute.net
-0.0.0.0 ae-fuj-w-p-1.nashkan.net
-0.0.0.0 ae-fuj-w-p-2.nashkan.net
-0.0.0.0 ae-fuj-w-p-3.nashkan.net
 0.0.0.0 ae1.indevs.in
 0.0.0.0 aecd74796f0ff8d20255d3286ec5cd89bf989b12.com
 0.0.0.0 aecoe.xyz
@@ -1506,6 +1503,7 @@
 0.0.0.0 ai-dns-235.ru
 0.0.0.0 ai-yuni.top
 0.0.0.0 ai.in3377.top
+0.0.0.0 ai.ravan.my.uy
 0.0.0.0 aibuddytech.com
 0.0.0.0 aihe.app
 0.0.0.0 aiiaguli.info
@@ -1525,7 +1523,6 @@
 0.0.0.0 aivpn.space
 0.0.0.0 aiyun007.top
 0.0.0.0 aiyunjiasu.net
-0.0.0.0 ajabk.cn
 0.0.0.0 ajh.academy.cdn.cloudflare.net
 0.0.0.0 ajh.college
 0.0.0.0 ajh.college.cdn.cloudflare.net
@@ -1543,6 +1540,7 @@
 0.0.0.0 akaineko3.easterndns.com
 0.0.0.0 akakamaized.net
 0.0.0.0 akamai360.net
+0.0.0.0 akanetheghost.lbry.ru
 0.0.0.0 akari.anime.com.my
 0.0.0.0 akashiro.co.id
 0.0.0.0 akbiuae.com
@@ -1625,6 +1623,7 @@
 0.0.0.0 amazingtechno.com
 0.0.0.0 amazonka7.ru
 0.0.0.0 amber-fox-bakery.com
+0.0.0.0 amber.dornavolt.com
 0.0.0.0 ambervpn.ru
 0.0.0.0 americanvpn.org
 0.0.0.0 amgr.asuscomm.com
@@ -1637,6 +1636,7 @@
 0.0.0.0 amnezia.org
 0.0.0.0 amnzstrg01.blob.core.windows.net
 0.0.0.0 amongusinreallifesussus.netlify.app
+0.0.0.0 amoo.bingi.co.uk
 0.0.0.0 amosstudios.com
 0.0.0.0 amosvpn.com
 0.0.0.0 amplify.info.north-kazakhstan.su.cdn.cloudflare.net
@@ -1658,6 +1658,7 @@
 0.0.0.0 ananas-ns2.duckdns.org
 0.0.0.0 anatanishadow.easterndns.com
 0.0.0.0 anchorfree.net
+0.0.0.0 anchorpolar.brenktech.com
 0.0.0.0 ancv.sytes.net
 0.0.0.0 andprbc0tc-20c12.kxcdn.com
 0.0.0.0 andrewnw.xyz
@@ -1795,6 +1796,7 @@
 0.0.0.0 app77.org
 0.0.0.0 appart.yoannchappaz.best
 0.0.0.0 apple-fun.ru
+0.0.0.0 apple.brenktech.com
 0.0.0.0 apple11.nowhearthis.co.uk
 0.0.0.0 apple8.dnsdyn.net
 0.0.0.0 applegame.xyz
@@ -1821,7 +1823,6 @@
 0.0.0.0 arashi.eu.org
 0.0.0.0 arashi.net.eu.org
 0.0.0.0 arashi.solutions
-0.0.0.0 arborlavender.heronglade.space
 0.0.0.0 arbvpesj.cc
 0.0.0.0 arbys-tacobelljobs.com
 0.0.0.0 arcai.com
@@ -1926,7 +1927,6 @@
 0.0.0.0 atvsh.ir
 0.0.0.0 atyrqg.com
 0.0.0.0 au-syd-w-f-1.nashkan.net
-0.0.0.0 au-syd-w-p-1.nashkan.net
 0.0.0.0 au.rslvr.eu
 0.0.0.0 audiobooks.netlibrary.click
 0.0.0.0 auraclient.com
@@ -1942,8 +1942,8 @@
 0.0.0.0 auth.vincenzodimaro.it.cdn.cloudflare.net
 0.0.0.0 authenticityvpn.xyz
 0.0.0.0 autobilly.com
+0.0.0.0 autumn.dornavolt.com
 0.0.0.0 autumnbreeze.co
-0.0.0.0 autumnpolar.kelpmoor.xyz
 0.0.0.0 auu.homes
 0.0.0.0 auu.mom
 0.0.0.0 auxometer.biretta.cloud-ip.cc
@@ -1994,6 +1994,7 @@
 0.0.0.0 ayucloud.shop
 0.0.0.0 ayucloudservices.com
 0.0.0.0 az.dz4fun.top
+0.0.0.0 azadi.goooalir.co.uk
 0.0.0.0 azerbaycanresanemiz.ir
 0.0.0.0 azi.homes
 0.0.0.0 azi.re
@@ -2045,7 +2046,7 @@
 0.0.0.0 bapplinks.com
 0.0.0.0 barintg.top
 0.0.0.0 barnabech.fr
-0.0.0.0 barsik.subaru-volga.com
+0.0.0.0 baroonedarya.ir
 0.0.0.0 bartproxies.com
 0.0.0.0 bas-ranmmm.nas64.de
 0.0.0.0 base99.com
@@ -2066,6 +2067,7 @@
 0.0.0.0 batyavps.net
 0.0.0.0 baxtri.ru
 0.0.0.0 bay15s.com
+0.0.0.0 bayraven.ashwren.xyz
 0.0.0.0 bazooki-infra.dev
 0.0.0.0 bbbbb.men
 0.0.0.0 bbl.lbry.ru
@@ -2373,6 +2375,7 @@
 0.0.0.0 bestveee.com
 0.0.0.0 bestvpn.help
 0.0.0.0 bestvpn.org
+0.0.0.0 bestvpnintheworld.com
 0.0.0.0 bestvpniraq.com
 0.0.0.0 bestvpnprovider.info
 0.0.0.0 bestvpnrating.com
@@ -2426,7 +2429,6 @@
 0.0.0.0 bhejcsfbhd.ipv64.net
 0.0.0.0 bhghhfhgffghfjh.152-53-136-204.plesk.page
 0.0.0.0 bhjxdrxfc.ipv64.net
-0.0.0.0 bhkdk.cn
 0.0.0.0 bhuibv.ipv64.net
 0.0.0.0 bhuosr.ipv64.net
 0.0.0.0 biba.ydns.eu
@@ -2450,6 +2452,7 @@
 0.0.0.0 biolicious.online
 0.0.0.0 biology.info.north-kazakhstan.su.cdn.cloudflare.net
 0.0.0.0 bipzefv7.com
+0.0.0.0 birch.ashwren.xyz
 0.0.0.0 bit01-mfivuot8.top
 0.0.0.0 bit02-u6bgppq7.top
 0.0.0.0 bitly-galatikx.duckdns.org
@@ -2465,7 +2468,6 @@
 0.0.0.0 bixnod.com
 0.0.0.0 bixorn.com
 0.0.0.0 bizdomain.store
-0.0.0.0 bjcgbc.cn
 0.0.0.0 bkfpidjc.com
 0.0.0.0 bl.eq.md
 0.0.0.0 blackbb.eu.org
@@ -2520,7 +2522,6 @@
 0.0.0.0 blockziziidesu.f5.si
 0.0.0.0 blog.artweb.website.cdn.cloudflare.net
 0.0.0.0 blog.kimiblock.top
-0.0.0.0 blog.net.rotinwest.com
 0.0.0.0 blog2.amlegion.org
 0.0.0.0 blokada.org
 0.0.0.0 blokuj.ujwie.co
@@ -2537,11 +2538,11 @@
 0.0.0.0 blurpath.com
 0.0.0.0 bmetrics.org
 0.0.0.0 bmext1static.b-cdn.net
-0.0.0.0 bmjwk.cn
 0.0.0.0 bmksmmb.cn
 0.0.0.0 bmqan2static.b-cdn.net
 0.0.0.0 bn0dghrx.com
 0.0.0.0 bnj0d3r2.com
+0.0.0.0 bo0ji.co.uk
 0.0.0.0 bobr.netphoenix.ru
 0.0.0.0 bobra.bid
 0.0.0.0 bobrikdobrik.duckdns.org
@@ -2565,6 +2566,7 @@
 0.0.0.0 booeuu.com
 0.0.0.0 booiuu.com
 0.0.0.0 bookisgood.work.gd
+0.0.0.0 bookmarksman.ir
 0.0.0.0 booksmarts.vercel.app
 0.0.0.0 boomproxy.com
 0.0.0.0 boomtunnel.com
@@ -2584,6 +2586,7 @@
 0.0.0.0 boredomss.a.ssl.fastly.net
 0.0.0.0 boredonasndkf.global.ssl.fastly.net
 0.0.0.0 borisov.page
+0.0.0.0 bostoncareer-chose.com.bostoncareercounselor.com
 0.0.0.0 botany.classes.spacejamhd.com
 0.0.0.0 botclassic.com
 0.0.0.0 botvpn.help
@@ -2591,6 +2594,7 @@
 0.0.0.0 bouquetberlin.org
 0.0.0.0 box.seidenstrabe.com
 0.0.0.0 box.telehelp.one
+0.0.0.0 bpn.wtf
 0.0.0.0 bqinoiq.com
 0.0.0.0 bqkqixr.com
 0.0.0.0 br.lfac.net.br
@@ -2856,6 +2860,7 @@
 0.0.0.0 cdn-7xf.pages.dev
 0.0.0.0 cdn-bright-sdk.b-cdn.net
 0.0.0.0 cdn-earnapp.b-cdn.net
+0.0.0.0 cdn.donttouchmeon.com
 0.0.0.0 cdn.powertull.it.com
 0.0.0.0 cdn.refined.pro
 0.0.0.0 cdn.streamr.com
@@ -2952,7 +2957,6 @@
 0.0.0.0 chaoxi.fun
 0.0.0.0 chaoyue.shop
 0.0.0.0 chapelhill.mywire.org
-0.0.0.0 chapternap.org
 0.0.0.0 chasa.pages.dev
 0.0.0.0 chasenbc.net
 0.0.0.0 chatgptpro.host
@@ -2970,6 +2974,7 @@
 0.0.0.0 chester.run
 0.0.0.0 chetoes.info.north-kazakhstan.su.cdn.cloudflare.net
 0.0.0.0 chevpn.com
+0.0.0.0 cheyenne.overwrap.phthisic.teleseryeme.com
 0.0.0.0 chice.me
 0.0.0.0 chicken.nuggets.are.good.privateimport.jp
 0.0.0.0 chickenalert.camdvr.org
@@ -3062,9 +3067,6 @@
 0.0.0.0 clearvpn.com
 0.0.0.0 clever-error-logging-in.web.app
 0.0.0.0 clever-vpn.net
-0.0.0.0 clever.jansenmedical.net
-0.0.0.0 clever.pbseducation1914.org
-0.0.0.0 clever.sjeducation.org
 0.0.0.0 clevertoolkit.com
 0.0.0.0 clic.eu.org
 0.0.0.0 clickfrom.app
@@ -3082,7 +3084,6 @@
 0.0.0.0 cloud.efreakbnc.net
 0.0.0.0 cloud.gqwyq.top
 0.0.0.0 cloud.graphicpoint.pl
-0.0.0.0 cloud.net.rotinwest.com
 0.0.0.0 cloud.samutz.com
 0.0.0.0 cloud.securifi.com.my
 0.0.0.0 cloud.tezoi.com
@@ -3186,7 +3187,6 @@
 0.0.0.0 connect-with.click
 0.0.0.0 connect.info.north-kazakhstan.su.cdn.cloudflare.net
 0.0.0.0 connect.pvdatanet.com
-0.0.0.0 connect.streambaza.store
 0.0.0.0 connectdns.hardon.cc
 0.0.0.0 connectionvpn.com
 0.0.0.0 connectkuailianvpn.com
@@ -3874,7 +3874,6 @@
 0.0.0.0 dashboard.adidasnmdcitysock.com.cdn.cloudflare.net
 0.0.0.0 dashboard.vincenzodimaro.it
 0.0.0.0 dashboard.vincenzodimaro.it.cdn.cloudflare.net
-0.0.0.0 dashi.mom
 0.0.0.0 dashuai.us
 0.0.0.0 dasypoedes.karrozzin.cloud-ip.cc
 0.0.0.0 database.development.sanluix.org
@@ -3968,9 +3967,9 @@
 0.0.0.0 delgombe.be
 0.0.0.0 deli-canzone.com
 0.0.0.0 demon.azurewebsites.net
-0.0.0.0 demonzero.xyz
 0.0.0.0 demy.name
 0.0.0.0 den9ve73l4rwc.cloudfront.net
+0.0.0.0 dena.irankhodro.co.uk
 0.0.0.0 dendrolatry.karrozzin.cloud-ip.cc
 0.0.0.0 dengefizyo.com
 0.0.0.0 departlamb.com
@@ -4953,7 +4952,6 @@
 0.0.0.0 dns.sneakypanda.org
 0.0.0.0 dns.sogemoge.art
 0.0.0.0 dns.soldier.terumi.club
-0.0.0.0 dns.speed-benz.co.uk
 0.0.0.0 dns.spirio.fr
 0.0.0.0 dns.srinivasrao.co.in
 0.0.0.0 dns.sshub.win
@@ -5201,7 +5199,6 @@
 0.0.0.0 dns2.sarakas.net
 0.0.0.0 dns2.sillav.dev
 0.0.0.0 dns2.slowb.ro
-0.0.0.0 dns2.srv-home.fr
 0.0.0.0 dns2.st4rs.net
 0.0.0.0 dns2.thylacine.co.nz
 0.0.0.0 dns2.vinc.me
@@ -5795,7 +5792,6 @@
 0.0.0.0 e0f.cx
 0.0.0.0 e105l6mnx3.execute-api.eu-west-3.amazonaws.com
 0.0.0.0 e23a.mooo.com
-0.0.0.0 e3fand.fesgheli.co.uk
 0.0.0.0 e5e8c12377d6919126cc1ba7be0c410e.top
 0.0.0.0 e5v4.duckdns.org
 0.0.0.0 e9a69782e0a4bf88513c1447548cb33e44737c0c.com
@@ -6050,7 +6046,6 @@
 0.0.0.0 eeeb.loan
 0.0.0.0 eepresearch.org
 0.0.0.0 efcloudvpn.com
-0.0.0.0 effuz.cn
 0.0.0.0 eglobaleducation.com
 0.0.0.0 egorovna.su
 0.0.0.0 egshe.myqnapcloud.com
@@ -6230,6 +6225,7 @@
 0.0.0.0 extrememath.info
 0.0.0.0 extrememath.net
 0.0.0.0 extremevpn.com
+0.0.0.0 eyiran35.suser.ir
 0.0.0.0 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir
 0.0.0.0 eyujichang.com
 0.0.0.0 ezhyperlix.xyz
@@ -6245,7 +6241,7 @@
 0.0.0.0 f43f8e0a28eef7e7ff0abf8669dfa203f59a6776.com
 0.0.0.0 f4ckdns.dl4mt.dev
 0.0.0.0 f4f.es
-0.0.0.0 f79dd6h67fbj.ir.meli-n13.info
+0.0.0.0 fable.brenktech.com
 0.0.0.0 fable.heronglade.space
 0.0.0.0 facade.myaddr.dev
 0.0.0.0 facomunit.ddns.net
@@ -6268,6 +6264,7 @@
 0.0.0.0 fanscloud.net
 0.0.0.0 fantagia.net
 0.0.0.0 fantasyhollow.com
+0.0.0.0 faq.slamawna.info
 0.0.0.0 faradns.net
 0.0.0.0 faradns2.net
 0.0.0.0 farewellkou.click
@@ -6700,6 +6697,7 @@
 0.0.0.0 fobwifi.com
 0.0.0.0 focuses.cc
 0.0.0.0 fodient.temenos.cloud-ip.cc
+0.0.0.0 fofo.rafkado-co.cyou
 0.0.0.0 foldandflyhigh.com
 0.0.0.0 foltrava.ru
 0.0.0.0 fontonwonton.github.io
@@ -6708,6 +6706,7 @@
 0.0.0.0 for-iran.goooalir.co.uk
 0.0.0.0 for-privacy.net
 0.0.0.0 for.my.subscribers.gg.schools.l5.ca
+0.0.0.0 for.you.goooalir.co.uk
 0.0.0.0 force.delystigemusikanter.com
 0.0.0.0 foreground.work
 0.0.0.0 forest-01.com
@@ -6753,6 +6752,7 @@
 0.0.0.0 free-signal.com
 0.0.0.0 free-vpn-connection.chris-pc.com
 0.0.0.0 free-vpn-maxvpn.maxvpn.me
+0.0.0.0 free-vpn-planet.net
 0.0.0.0 free-vpn.club
 0.0.0.0 free-vpn.en.softonic.com
 0.0.0.0 free-vpn.pro
@@ -6967,9 +6967,6 @@
 0.0.0.0 gatepro.duckdns.org
 0.0.0.0 gatern.info
 0.0.0.0 gateway.fomichev.cloud
-0.0.0.0 gb-cov-w-f-1.nashkan.net
-0.0.0.0 gb-cov-w-f-2.nashkan.net
-0.0.0.0 gb-cov-w-p-1.nashkan.net
 0.0.0.0 gb-lon-w-f-1.nashkan.net
 0.0.0.0 gb-lon-w-p-1.nashkan.net
 0.0.0.0 gb-lon-w-p-2.nashkan.net
@@ -7402,7 +7399,6 @@
 0.0.0.0 hahwugqe.com
 0.0.0.0 hai913.com
 0.0.0.0 hai915.com
-0.0.0.0 haidecihang.cn
 0.0.0.0 haihu-purokisi-2.easterndns.com
 0.0.0.0 hail-hman.vasyanproject21.pro
 0.0.0.0 haioujiasu.com
@@ -7421,7 +7417,6 @@
 0.0.0.0 hanniel.tech
 0.0.0.0 hanzibridge.com
 0.0.0.0 haphazardlyx.com
-0.0.0.0 hapoo.nanaz.co.uk
 0.0.0.0 happ-on.ru
 0.0.0.0 happ-proxy.biz
 0.0.0.0 happ-vpn.me
@@ -7484,7 +7479,6 @@
 0.0.0.0 helios-browser.rf.gd
 0.0.0.0 helios-browser.vercel.app
 0.0.0.0 helios-ub.netlify.app
-0.0.0.0 heliu.bond
 0.0.0.0 helium.com
 0.0.0.0 hello-free.com
 0.0.0.0 hello-ins.com
@@ -7822,9 +7816,6 @@
 0.0.0.0 hkns.gzelvis.com
 0.0.0.0 hkssnetwork.org
 0.0.0.0 hkt.kozow.com
-0.0.0.0 hl-jsq.pro
-0.0.0.0 hljsq.bond
-0.0.0.0 hljsq.shop
 0.0.0.0 hmavpn.com
 0.0.0.0 hmn.asia
 0.0.0.0 hmn.today
@@ -7862,7 +7853,6 @@
 0.0.0.0 holehale.com
 0.0.0.0 holidayphoto.xyz
 0.0.0.0 hollow-mint.com
-0.0.0.0 holonli2.cactostel.site
 0.0.0.0 holyunblocker.imsorryeveryfollowme.com
 0.0.0.0 holyunblocker.org
 0.0.0.0 home-server.store
@@ -8021,6 +8011,7 @@
 0.0.0.0 hubhose.com
 0.0.0.0 hubups.com
 0.0.0.0 humanevpn.xyz
+0.0.0.0 hungary.privacy-dns.pw
 0.0.0.0 hungry.freetls.fastly.net
 0.0.0.0 hunterscome.v6.navy
 0.0.0.0 huntllcx.cn
@@ -8156,11 +8147,11 @@
 0.0.0.0 iloveto.talk4fun.net
 0.0.0.0 ilpphgf.ipv64.net
 0.0.0.0 ilumu.com
-0.0.0.0 im.dumaniltd.co.uk
 0.0.0.0 imaal.byu.edu
 0.0.0.0 imageflow.club
 0.0.0.0 imagetrove.org
 0.0.0.0 imbavpn.mom
+0.0.0.0 imboring.bostoncareercounselor.com
 0.0.0.0 imfroggingit.soloo.win
 0.0.0.0 imgcache.b-cdn.net
 0.0.0.0 imgg.work
@@ -8185,6 +8176,7 @@
 0.0.0.0 incloak.es
 0.0.0.0 incog.works
 0.0.0.0 incognito-static-version.pages.dev
+0.0.0.0 india.privacy-dns.pw
 0.0.0.0 indiaproxy.win
 0.0.0.0 indiavpn.io
 0.0.0.0 indo-ssh.com
@@ -8300,7 +8292,6 @@
 0.0.0.0 iqbbhmzh.com
 0.0.0.0 iqia.org
 0.0.0.0 ir.closcloud.co.uk
-0.0.0.0 ir.planet35.cn
 0.0.0.0 iran.ir.rotinwest.com
 0.0.0.0 irckyb7t9a.com
 0.0.0.0 ire.danielfreyr.com
@@ -8345,7 +8336,6 @@
 0.0.0.0 itproxy.top
 0.0.0.0 itranslator.info
 0.0.0.0 its-giving.qwyns-up.in-here.yo.baumgardner.us
-0.0.0.0 its.fastprx.co.uk
 0.0.0.0 itself.cc
 0.0.0.0 itsnotevil.com
 0.0.0.0 itworks4u.nl
@@ -8357,6 +8347,7 @@
 0.0.0.0 ivecoolk.help
 0.0.0.0 ivica-vulas.from.hr
 0.0.0.0 ivnkn.xyz
+0.0.0.0 ivory.valencaroast.com
 0.0.0.0 ivoryharbor.ashwren.xyz
 0.0.0.0 ivpn.info
 0.0.0.0 ivpn.net
@@ -8385,6 +8376,7 @@
 0.0.0.0 j8rfgtyj8h.easterndns.com
 0.0.0.0 jabber-germany.de
 0.0.0.0 jabber-server.de
+0.0.0.0 jackal.keremlino.lifestyle
 0.0.0.0 jackyes.ovh
 0.0.0.0 jaderain.kelpmoor.xyz
 0.0.0.0 jaforen.xyz
@@ -8526,7 +8518,6 @@
 0.0.0.0 jonzalvo.duckdns.org
 0.0.0.0 jooy.cc
 0.0.0.0 jopidf.ipv64.net
-0.0.0.0 jordanburrow.com
 0.0.0.0 jordansmathwork-v6-9aqvg.kinsta.page
 0.0.0.0 jordansmathwork.org
 0.0.0.0 jordansmathworkis.life
@@ -8582,6 +8573,7 @@
 0.0.0.0 jumpvpn.homes
 0.0.0.0 jumpvpn.mom
 0.0.0.0 juniorvpn.xyz
+0.0.0.0 juniper.ashwren.xyz
 0.0.0.0 jupon.karrozzin.cloud-ip.cc
 0.0.0.0 juproxy.com
 0.0.0.0 jurre-home.duckdns.org
@@ -8662,6 +8654,7 @@
 0.0.0.0 kaomojiz.mom
 0.0.0.0 karaseee.f5.si
 0.0.0.0 karatasvpn.com
+0.0.0.0 karen.mrdatac.ir
 0.0.0.0 karnuvia.ru
 0.0.0.0 karo-vpn.xyz
 0.0.0.0 katakanachart.com
@@ -9090,6 +9083,7 @@
 0.0.0.0 l4bor.com
 0.0.0.0 la-doh.stuptech.com
 0.0.0.0 lablancer.com
+0.0.0.0 labubuvpn.com
 0.0.0.0 lacertilian.karrozzin.cloud-ip.cc
 0.0.0.0 lacsr.cc
 0.0.0.0 laddersoftfloor.zone.id
@@ -9103,6 +9097,7 @@
 0.0.0.0 lagomvpn.org
 0.0.0.0 lagomvpn.ru
 0.0.0.0 lagoon.complex.abrdns.com
+0.0.0.0 lagoon.dornavolt.com
 0.0.0.0 lakaspi.pro
 0.0.0.0 lamdtl.giize.com
 0.0.0.0 lamnia.co.uk
@@ -9226,7 +9221,6 @@
 0.0.0.0 letsvpn-kuailian.com
 0.0.0.0 letsvpn-kuailian.net
 0.0.0.0 letsvpn-world.com
-0.0.0.0 letsvpn-zh.cn
 0.0.0.0 letsvpn.dev
 0.0.0.0 letsvpn.in
 0.0.0.0 letsvpn.info
@@ -9268,7 +9262,6 @@
 0.0.0.0 liftproxy.xyz
 0.0.0.0 light.dornavolt.com
 0.0.0.0 light.registration.abrdns.com
-0.0.0.0 lightmeadow.ashwren.xyz
 0.0.0.0 lightningxvpn.com
 0.0.0.0 lightsped.duckdns.org
 0.0.0.0 lightspeed.lat
@@ -9555,6 +9548,7 @@
 0.0.0.0 math.easterndns.com
 0.0.0.0 math.info.north-kazakhstan.su.cdn.cloudflare.net
 0.0.0.0 math.internetbowser.com
+0.0.0.0 math.islife.bostoncareercounselor.com
 0.0.0.0 math.learningcenter.edu.dimitriecantemir.ro
 0.0.0.0 math.netlab.my.id
 0.0.0.0 math.vincenzodimaro.it
@@ -9570,13 +9564,13 @@
 0.0.0.0 mathisveryfun.theworkpc.com
 0.0.0.0 mathlearning.tech
 0.0.0.0 mathnodes.com
-0.0.0.0 mathpoop.com
 0.0.0.0 mathprofession.buzz.cdn.cloudflare.net
 0.0.0.0 mathrules.dev
 0.0.0.0 mathtestprep.pages.dev
 0.0.0.0 mathworkforreal.lbry.ru
 0.0.0.0 matorian.pro
 0.0.0.0 matrixvpn.net
+0.0.0.0 matrixxx.vip
 0.0.0.0 matrixxx.wtf
 0.0.0.0 mavalleenumerique.hopto.org
 0.0.0.0 mavotek.xyz
@@ -9598,7 +9592,6 @@
 0.0.0.0 mcam5ub8.com
 0.0.0.0 mccants.link
 0.0.0.0 mccloud.vip
-0.0.0.0 mci.ertasf.co.uk
 0.0.0.0 mcleancountyunit5.org
 0.0.0.0 mcore.us.to
 0.0.0.0 mcsstatic.com
@@ -9616,7 +9609,6 @@
 0.0.0.0 me-when-i-lie.eaglercraft.cc
 0.0.0.0 meadowcedar.kelpmoor.xyz
 0.0.0.0 meadowriver.heronglade.space
-0.0.0.0 meadowsnow.sorrelbay.xyz
 0.0.0.0 mechanicalvpn.xyz
 0.0.0.0 mechanikdns.kozow.com
 0.0.0.0 media.network
@@ -9633,6 +9625,7 @@
 0.0.0.0 meimeivpn.com
 0.0.0.0 mekilavo.hair
 0.0.0.0 melisatea.com
+0.0.0.0 melli.sincevidaokthen.co.uk
 0.0.0.0 mellowtel-bucket.s3.us-east-1.amazonaws.com
 0.0.0.0 meloo.bond
 0.0.0.0 melqorvixa.xyz
@@ -9643,7 +9636,6 @@
 0.0.0.0 meowless.club
 0.0.0.0 mer6y5.com
 0.0.0.0 merchvault.xyz
-0.0.0.0 meshoravpn.com
 0.0.0.0 mesl.cloud
 0.0.0.0 message.registration.abrdns.com
 0.0.0.0 metacubex.one
@@ -9675,7 +9667,6 @@
 0.0.0.0 miaona.xyz
 0.0.0.0 mickedi.isgood.host
 0.0.0.0 micro.alloxr.info
-0.0.0.0 microsoft.com.net.rotinwest.com
 0.0.0.0 microvpn.com
 0.0.0.0 midgard.asguardian.de
 0.0.0.0 mifengjsd.com
@@ -9819,6 +9810,7 @@
 0.0.0.0 mogujiasu.net
 0.0.0.0 moguvpn.net
 0.0.0.0 mohamedadel.cfd
+0.0.0.0 mohsen.mci.abrdns.com
 0.0.0.0 moidns.hopto.org
 0.0.0.0 moise-et-maurice-gardent-la-maison.schneiderus.org
 0.0.0.0 moist.vercel.app
@@ -9852,6 +9844,7 @@
 0.0.0.0 morevpn.com
 0.0.0.0 morgenegg.duckdns.org
 0.0.0.0 morivpn.online
+0.0.0.0 mosssky.dornavolt.com
 0.0.0.0 mossvalley.sorrelbay.xyz
 0.0.0.0 moto.adg.siudzinski.net
 0.0.0.0 motor-cycle-part.org
@@ -9874,14 +9867,17 @@
 0.0.0.0 mrvpvn.com
 0.0.0.0 msbabkiesclass.com
 0.0.0.0 msc.mcafee.com
+0.0.0.0 msn.hono.mrdatac.ir
 0.0.0.0 msr177.com
 0.0.0.0 msstore-submissions.s3.us-east-1.amazonaws.com
 0.0.0.0 msudom.com
+0.0.0.0 mt11.telehelp.one
+0.0.0.0 mt15.telehelp.one
 0.0.0.0 mt4.leeroy.uz
+0.0.0.0 mt5.telehelp.one
 0.0.0.0 mtagprox.com
 0.0.0.0 mtpro.xyz
 0.0.0.0 mtproxy.mom
-0.0.0.0 mtviewbaptist.org
 0.0.0.0 mtyrqg.com
 0.0.0.0 muchproxy.com
 0.0.0.0 mudfish.net
@@ -9919,6 +9915,7 @@
 0.0.0.0 my-safe-net.com
 0.0.0.0 my.8484848.cn
 0.0.0.0 my.englishpapers.online
+0.0.0.0 my.fastprx.co.uk
 0.0.0.0 my.worksheetsforteachers.org
 0.0.0.0 my1337jog.run
 0.0.0.0 my52.my
@@ -10033,7 +10030,6 @@
 0.0.0.0 n7vh8i2u.com
 0.0.0.0 n872988.lumenpost.top
 0.0.0.0 n8z7zwivjg.execute-api.us-east-1.amazonaws.com
-0.0.0.0 nab.goooalir.co.uk
 0.0.0.0 nahidontneed.help
 0.0.0.0 naichacloud.net
 0.0.0.0 naichayun.net
@@ -10154,7 +10150,6 @@
 0.0.0.0 newlibrarian.myqnapcloud.com
 0.0.0.0 newlockdoor.com
 0.0.0.0 newproxylist.net
-0.0.0.0 newvorod.cactostel.site
 0.0.0.0 newvpn.cc
 0.0.0.0 newvpn.help
 0.0.0.0 newyorkps.org
@@ -10229,9 +10224,6 @@
 0.0.0.0 nkfkhcfe.com
 0.0.0.0 nkn.org
 0.0.0.0 nkqts9j4.com
-0.0.0.0 nl-ams-w-p-1.nashkan.net
-0.0.0.0 nl-dro-w-f-1.nashkan.net
-0.0.0.0 nl-dro-w-p-1.nashkan.net
 0.0.0.0 nl.berov.ru
 0.0.0.0 nl.dns.privex.io
 0.0.0.0 nl.dns.shx.su
@@ -10396,7 +10388,6 @@
 0.0.0.0 ns.mtsoln.com
 0.0.0.0 ns.net.kg
 0.0.0.0 ns.ral9005.org
-0.0.0.0 ns.solutics.ec
 0.0.0.0 ns.solutionsbest.de
 0.0.0.0 ns.trcnet.fi
 0.0.0.0 ns0.fdn.fr
@@ -10474,7 +10465,6 @@
 0.0.0.0 o2comm-prd.norton.com
 0.0.0.0 oakdenet.com
 0.0.0.0 oapahs.ipv64.net
-0.0.0.0 oasispalm.dornavolt.com
 0.0.0.0 oasisxvpn.com
 0.0.0.0 obereza.ru
 0.0.0.0 obeshbarmak.kz
@@ -10485,6 +10475,7 @@
 0.0.0.0 observe.clean.abrdns.com
 0.0.0.0 obtruncate.karrozzin.cloud-ip.cc
 0.0.0.0 occupy.registration.abrdns.com
+0.0.0.0 ocean.brenktech.com
 0.0.0.0 oceanaurora.heronglade.space
 0.0.0.0 oceanbrowser.co
 0.0.0.0 oceancloud.asia
@@ -10521,6 +10512,7 @@
 0.0.0.0 ok-ishot.global.ssl.fastly.net
 0.0.0.0 ok-vpn.io
 0.0.0.0 okado.online
+0.0.0.0 okala.mrdatac.ir
 0.0.0.0 okayfreedom.com
 0.0.0.0 okayvpn.com
 0.0.0.0 okedr.ru
@@ -10627,6 +10619,7 @@
 0.0.0.0 orange1.freeddns.us
 0.0.0.0 orangesarefruits.com
 0.0.0.0 orau.lz0724.com
+0.0.0.0 orbit.brenktech.com
 0.0.0.0 orbitly.s3.eu-central-1.amazonaws.com
 0.0.0.0 orbitlyapp.com
 0.0.0.0 orbitqgr7v.info
@@ -10658,7 +10651,6 @@
 0.0.0.0 oszx.co
 0.0.0.0 otmwumj6qw5em0zb.me
 0.0.0.0 otniscool.com
-0.0.0.0 otterglow.sorrelbay.xyz
 0.0.0.0 ouer.cc
 0.0.0.0 ourip.info
 0.0.0.0 oury.privado.ovh
@@ -10850,7 +10842,6 @@
 0.0.0.0 personalvpn.com
 0.0.0.0 personaly.click
 0.0.0.0 petal.heronglade.space
-0.0.0.0 petal.sorrelbay.xyz
 0.0.0.0 petervpn.com
 0.0.0.0 petezah.pages.dev
 0.0.0.0 petezahbare.adidasnmdcitysock.com.cdn.cloudflare.net
@@ -10999,6 +10990,7 @@
 0.0.0.0 plex.skin57.de
 0.0.0.0 plichaa12.ddns.net
 0.0.0.0 pliswmwj.com
+0.0.0.0 plotful.tram.unworkmanlike.teleseryegroup.com
 0.0.0.0 plov.loan
 0.0.0.0 plppay.com
 0.0.0.0 plugnearn.com
@@ -11010,7 +11002,6 @@
 0.0.0.0 pngheader.amerid.abrdns.com
 0.0.0.0 pns2.sadraidc.com
 0.0.0.0 poatvpn.com
-0.0.0.0 pocketbook.portolano.valor.teleseryeshd.com
 0.0.0.0 poft.top
 0.0.0.0 point.scheduleholiday.christmas
 0.0.0.0 pointed.cc
@@ -11496,7 +11487,6 @@
 0.0.0.0 qandoria.ru
 0.0.0.0 qarlovim.hair
 0.0.0.0 qasfmp.com
-0.0.0.0 qavi-rot.0-1-2-1.ir
 0.0.0.0 qavrenio.ru
 0.0.0.0 qaxwjqdo.com
 0.0.0.0 qaz.tw
@@ -11558,8 +11548,8 @@
 0.0.0.0 quantumultx.org
 0.0.0.0 quantvpn.app
 0.0.0.0 quarkvpn.com
-0.0.0.0 quartz-6p8v-ridge-53.matialz.ir
 0.0.0.0 quasar.ezlearning.qzz.io
+0.0.0.0 quasar.lbry.ru
 0.0.0.0 quasar.ub.phuri.cc
 0.0.0.0 quasar.vcsa.superportret.ru
 0.0.0.0 qubavpn.com
@@ -11651,7 +11641,6 @@
 0.0.0.0 rammerhead.x443.pw
 0.0.0.0 rammernutsack.ooguy.com
 0.0.0.0 rammersharkie.freeddns.org
-0.0.0.0 ramo.hono.mrdatac.ir
 0.0.0.0 ramy.run.place
 0.0.0.0 randomdomain.shop
 0.0.0.0 rannma-saikou.easterndns.com
@@ -11708,7 +11697,6 @@
 0.0.0.0 recmata.com
 0.0.0.0 red.global.ssl.fastly.net
 0.0.0.0 redfinger.com
-0.0.0.0 redflag.yazaebalsyadelatproxy.com
 0.0.0.0 redproxy.pw
 0.0.0.0 redscrape.com
 0.0.0.0 redsea.meetz.pw
@@ -11837,7 +11825,6 @@
 0.0.0.0 rivermap.cc
 0.0.0.0 riversideacademy.site
 0.0.0.0 riversideacademy.site.cdn.cloudflare.net
-0.0.0.0 rivrs.bond
 0.0.0.0 rizzgodmogger.duckdns.org
 0.0.0.0 rj7wzq-8080.csb.app
 0.0.0.0 rjaldorau.com
@@ -11881,6 +11868,7 @@
 0.0.0.0 roseivory.ashwren.xyz
 0.0.0.0 rosinbyvcsa.lbry.ru
 0.0.0.0 roskomnadzor.dev
+0.0.0.0 roskompozor.ddns.net
 0.0.0.0 roto.sincevidaokthen.co.uk
 0.0.0.0 rotvpn.com
 0.0.0.0 roucious.dyndns-remote.com
@@ -12074,6 +12062,7 @@
 0.0.0.0 science.vincenzodimaro.it
 0.0.0.0 science.vincenzodimaro.it.cdn.cloudflare.net
 0.0.0.0 science.wikidelia.net
+0.0.0.0 sciencei.slife.bostoncareercounselor.com
 0.0.0.0 scienceis.life.bostoncareercounselor.com
 0.0.0.0 scienceisl.ife.bostoncareercounselor.com
 0.0.0.0 scienceislife.bostoncareercounselor.com
@@ -12096,7 +12085,6 @@
 0.0.0.0 sdfklsfdafopk.aiskdljf.slidersgy.com
 0.0.0.0 sdiybt.info.north-kazakhstan.su.cdn.cloudflare.net
 0.0.0.0 sdkconfig.tlivedns.com
-0.0.0.0 sdmvipaff.cc
 0.0.0.0 sdns22.gkonuralp.com
 0.0.0.0 sdtfghjbnm.152-53-136-204.plesk.page
 0.0.0.0 sdvizhkov.ru
@@ -12307,7 +12295,6 @@
 0.0.0.0 shinevpn.org
 0.0.0.0 shitblocker.com
 0.0.0.0 shiyongvpn.com
-0.0.0.0 sholi.cactostel.site
 0.0.0.0 shoopit.com
 0.0.0.0 shop-books-school.vercel.app
 0.0.0.0 shop.aeroantenna.com
@@ -12334,6 +12321,7 @@
 0.0.0.0 sigmavpn.homes
 0.0.0.0 sigmavpn.lol
 0.0.0.0 signup-express-vpn.guru
+0.0.0.0 silk.kelpmoor.xyz
 0.0.0.0 sillygaming.org
 0.0.0.0 silversurf.info
 0.0.0.0 simple-education.xyz
@@ -12388,9 +12376,7 @@
 0.0.0.0 skibiditoilet-will-be-mine.camdvr.org
 0.0.0.0 skilledconfine.com
 0.0.0.0 skipdns.link
-0.0.0.0 skipns.com
 0.0.0.0 skrt.f5.si
-0.0.0.0 sky.heronglade.space
 0.0.0.0 skycoin.com
 0.0.0.0 skydragoness.com
 0.0.0.0 skyfireworld.com
@@ -12563,7 +12549,6 @@
 0.0.0.0 sradg.eastus.cloudapp.azure.com
 0.0.0.0 srfshrk.net
 0.0.0.0 srlvptke.com
-0.0.0.0 srv-bowumq.tinagh.shop
 0.0.0.0 srv01.dns64.de
 0.0.0.0 srv02.dns64.de
 0.0.0.0 srv03.dns64.de
@@ -12574,6 +12559,7 @@
 0.0.0.0 ss.microbaidu.com
 0.0.0.0 ssarea.com
 0.0.0.0 ssbdgef.com
+0.0.0.0 ssd.medisyctl.info
 0.0.0.0 ssdairport.com
 0.0.0.0 ssgreen.org
 0.0.0.0 ssh-storage.ru
@@ -12677,7 +12663,7 @@
 0.0.0.0 stkv.space
 0.0.0.0 stolitomson.com
 0.0.0.0 stolitomsonvpn.com
-0.0.0.0 stonedrift.brenktech.com
+0.0.0.0 stone.kelpmoor.xyz
 0.0.0.0 stop-block.com
 0.0.0.0 storefront.ink
 0.0.0.0 stormnighter.com
@@ -12713,18 +12699,19 @@
 0.0.0.0 subclsnet.com
 0.0.0.0 sudo.rm-rf.cloud
 0.0.0.0 sudoukayo.dtdns.org
+0.0.0.0 sugovpn.com
 0.0.0.0 suinfra.com
 0.0.0.0 sukidayo.eu.org
 0.0.0.0 sulink.life
 0.0.0.0 sulinkcloud.github.io
 0.0.0.0 summer.bury.abrdns.com
-0.0.0.0 summitag.org
 0.0.0.0 sun.brenktech.com
 0.0.0.0 sunbeam-market.com
 0.0.0.0 sundalandia.pp.ua
 0.0.0.0 suniproxy.com
 0.0.0.0 sunny-cactus-cafe.com
 0.0.0.0 sunnygyl.com
+0.0.0.0 sunprism.valencaroast.com
 0.0.0.0 sunset-grove-farm.com
 0.0.0.0 sunsett.cc
 0.0.0.0 sunsett.cc.cdn.cloudflare.net
@@ -12828,6 +12815,7 @@
 0.0.0.0 swapip.com
 0.0.0.0 swcloud.io
 0.0.0.0 swe.try-dns.com
+0.0.0.0 sweden.privacy-dns.pw
 0.0.0.0 sweethome.in.eu.org
 0.0.0.0 sweethomego.com
 0.0.0.0 sweetline.info
@@ -12892,7 +12880,6 @@
 0.0.0.0 tapfut.cc
 0.0.0.0 tartanbahn.eu.org
 0.0.0.0 tasknivol.com
-0.0.0.0 tassian.goooalir.co.uk
 0.0.0.0 taxif.us
 0.0.0.0 tb2hgc4485.execute-api.us-east-1.amazonaws.com
 0.0.0.0 tbjr6.com
@@ -12960,6 +12947,7 @@
 0.0.0.0 teyyw.com
 0.0.0.0 tf8jqyca.com
 0.0.0.0 tfckwhed.com
+0.0.0.0 tg.danvork.su
 0.0.0.0 tgahv25bk2.site
 0.0.0.0 tgda.best
 0.0.0.0 tgdru.ipv64.net
@@ -13221,6 +13209,7 @@
 0.0.0.0 track.registration.abrdns.com
 0.0.0.0 tradeadspace.info
 0.0.0.0 trafictour.com
+0.0.0.0 trail.ashwren.xyz
 0.0.0.0 tranquil.complex.abrdns.com
 0.0.0.0 tranquilitytrek.com
 0.0.0.0 translatorvpn.xyz
@@ -13514,7 +13503,6 @@
 0.0.0.0 united-arab-emirates.privacy-dns.pw
 0.0.0.0 uniub.srvdns.de
 0.0.0.0 universityproxy.net
-0.0.0.0 unix.sr3z.com
 0.0.0.0 unixfox.duckdns.org
 0.0.0.0 unknownn.easterndns.com
 0.0.0.0 unknownproxies.com
@@ -13579,16 +13567,9 @@
 0.0.0.0 us-central1-anku-e1b04.cloudfunctions.net
 0.0.0.0 us-central1-prod-global-7vpn.cloudfunctions.net
 0.0.0.0 us-central1-sky-cloud-6227a.cloudfunctions.net
-0.0.0.0 us-chi-w-f-1.nashkan.net
-0.0.0.0 us-chi-w-p-1.nashkan.net
 0.0.0.0 us-dal-w-p-1.nashkan.net
 0.0.0.0 us-hil-w-f-1.nashkan.net
 0.0.0.0 us-hil-w-p-1.nashkan.net
-0.0.0.0 us-jac-w-f-1.nashkan.net
-0.0.0.0 us-jac-w-p-1.nashkan.net
-0.0.0.0 us-kan-w-f-1.nashkan.net
-0.0.0.0 us-kan-w-p-1.nashkan.net
-0.0.0.0 us-lax-w-f-1.nashkan.net
 0.0.0.0 us-ny.foxyfy.net
 0.0.0.0 us-nyc-w-f-1.nashkan.net
 0.0.0.0 us-nyc-w-p-1.nashkan.net
@@ -13764,7 +13745,6 @@
 0.0.0.0 varkotim.study
 0.0.0.0 vashvpn.help
 0.0.0.0 vasiliysoldatkin.ru
-0.0.0.0 vasle.goooalir.co.uk
 0.0.0.0 vasya-sad.px.i81.ru
 0.0.0.0 vaultmint.cfd
 0.0.0.0 vbox-proxy.netlify.app
@@ -14184,7 +14164,6 @@
 0.0.0.0 vpnmir.xyz
 0.0.0.0 vpnmod.mom
 0.0.0.0 vpnmonster.mom
-0.0.0.0 vpnmonster.ru
 0.0.0.0 vpnmylock.online
 0.0.0.0 vpnn-online.com
 0.0.0.0 vpnn.io
@@ -14342,7 +14321,6 @@
 0.0.0.0 vps1.rootax.org
 0.0.0.0 vps2.jnraptor.net
 0.0.0.0 vps2.rootax.org
-0.0.0.0 vpstv.lol
 0.0.0.0 vpsus3.pzhg.me
 0.0.0.0 vptskmzra.com
 0.0.0.0 vqols.cc
@@ -14373,7 +14351,9 @@
 0.0.0.0 vyprvpn.com
 0.0.0.0 vzrsy.com
 0.0.0.0 w--e.giize.com
+0.0.0.0 w2b.silkgalaxy.click
 0.0.0.0 w2fe9j5f.com
+0.0.0.0 w2s1.wrentrail.cfd
 0.0.0.0 w6wgmwa4bd.execute-api.us-east-1.amazonaws.com
 0.0.0.0 wabs8nuc.com
 0.0.0.0 wadsworthyouthbasketball.org
@@ -14384,7 +14364,6 @@
 0.0.0.0 waiwangjiasu.net
 0.0.0.0 wakevpn.com
 0.0.0.0 wakou-engineering-univ.site
-0.0.0.0 waladunit.com
 0.0.0.0 walhalla.freemyip.com
 0.0.0.0 walker.mynetgear.com
 0.0.0.0 wall.clean.abrdns.com
@@ -14535,7 +14514,6 @@
 0.0.0.0 wifimeshnet.cc
 0.0.0.0 wifrousl.spdns.de
 0.0.0.0 wiggly-owl.surge.sh
-0.0.0.0 wii23upuz2in4.online
 0.0.0.0 wiki.jimmyqrg.com
 0.0.0.0 wiki.schooloqy.com
 0.0.0.0 wikimedia-dns.org
@@ -14991,7 +14969,6 @@
 0.0.0.0 ygjsq.com
 0.0.0.0 ygpy.net
 0.0.0.0 yh.themcgoughs.org
-0.0.0.0 yhfl.org
 0.0.0.0 yields.site
 0.0.0.0 yihuacenter.com
 0.0.0.0 yilian.me
@@ -15094,6 +15071,7 @@
 0.0.0.0 ywtm5afvcjjihelual.online
 0.0.0.0 yy.in6.to
 0.0.0.0 yyd2nijb.com
+0.0.0.0 yyfdchiyf.co.uk
 0.0.0.0 yyg.ink
 0.0.0.0 yyrfn.com
 0.0.0.0 yyssr.net
@@ -15119,6 +15097,7 @@
 0.0.0.0 zadmin.dev
 0.0.0.0 zagbit.com
 0.0.0.0 zahn-hoffmann.de
+0.0.0.0 zak.ravan.my.uy
 0.0.0.0 zakaria.website
 0.0.0.0 zalmos.com
 0.0.0.0 zangyovpn.xyz
@@ -15240,7 +15219,6 @@
 0.0.0.0 znselxsz.com
 0.0.0.0 zoihvj9m.com
 0.0.0.0 zone51.online
-0.0.0.0 zone51.website
 0.0.0.0 zonevpn.com
 0.0.0.0 zoog-china-vpn.com
 0.0.0.0 zoog.info
